@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tu as fain.Commander vite chez nous</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="topbar">
+  <div class="topbar__inner">
+    <a href="#accueil" class="logo">
+      <span class="logo__mark">CH</span>
+      <span class="logo__text">BIENVENUE CHEZ CHRIS EXPRESSE</span>
+    </a>
+    <nav class="mainnav" id="mainnav">
+      <button class="mainnav__link is-active" data-target="accueil">Accueil</button>
+      <button class="mainnav__link" data-target="restaurants">Restaurants</button>
+      <button class="mainnav__link" data-target="plats">Plats</button>
+      <button class="mainnav__link" data-target="commandes">Commandes</button>
+      <button class="mainnav__link" data-target="livreurs">Livreurs</button>
+    </nav>
+    <button class="btn btn--accent topbar__cta" onclick="Huber.goTo('plats')">Commander maintenant</button>
+    <button class="navtoggle" id="navToggle" aria-label="Ouvrir le menu">☰</button>
+  </div>
+</header>
+
+<main>
+
+<!-- ===== ACCUEIL ===== -->
+<section class="view is-active" id="accueil">
+
+  <section class="hero">
+    <div class="hero__bg-lines" aria-hidden="true"></div>
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow">faite votre commande chez nous &amp; on prend soing de votre livraison</p>
+        <h1 class="hero__title">Tu as fain?<br>commander vite <span class="accent-text">chez nous</span>.</h1>
+        <p class="hero__sub">Chez nous les plat sont meulleur.Et a bon prix.</p>
+        <div class="hero__actions">
+          <button class="btn btn--accent btn--lg" onclick="Huber.goTo('plats')">Voir les plats</button>
+         
+        </div>
+      </div>
+
+      <div class="meter" aria-label="Commande en cours de livraison">
+        <div class="meter__head">
+          <span class="meter__dot"></span> LIVRAISON EN COURS
+        </div>
+        <div class="meter__route">Koba Resto → Ankorondrano</div>
+        <div class="meter__price" id="meterPrice">8 000 Ar</div>
+        <div class="meter__foot">
+          <span id="meterKm">0 plat(s)</span>
+          <span id="meterTime">00:00</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photos figées publicitaires -->
+  <section class="showcase">
+    <div class="showcase__head">
+      <h2>Bon plan pour vous</h2>
+      <p>Nos plat est apporter de maint et livré en quelque minute.</p>
+    </div>
+    <div class="showcase__grid">
+      <figure class="showcase__item showcase__item--tall">
+        <img src="https://raw.githubusercontent.com/surhud004/Foodish/main/public/assets/images/biryani/biryani7.jpg" alt="Riz biryani généreusement garni, fumant et parfumé" loading="lazy">
+        <figcaption>Des riz contoné bien chaud</figcaption>
+      </figure>
+      <figure class="showcase__item">
+        <img src="https://raw.githubusercontent.com/surhud004/Foodish/main/public/assets/images/burger/burger4.jpg" alt="Burger juteux avec fromage fondant" loading="lazy">
+        <figcaption>Burger bien juteux</figcaption>
+      </figure>
+      <figure class="showcase__item">
+        <img src="https://raw.githubusercontent.com/surhud004/Foodish/main/public/assets/images/pizza/pizza3.jpg" alt="Pizza garnie sortant du four" loading="lazy">
+        <figcaption>Pizzas croustillantes bien fondant</figcaption>
+      </figure>
+      <figure class="showcase__item">
+        <img src="https://raw.githubusercontent.com/surhud004/Foodish/main/public/assets/images/dessert/dessert9.jpg" alt="Dessert gourmand et coloré" loading="lazy">
+        <figcaption>Deser mouelle au crème</figcaption>
+      </figure>
+      <figure class="showcase__item">
+        <img src="https://raw.githubusercontent.com/surhud004/Foodish/main/public/assets/images/pasta/pasta2.jpg" alt="Pâtes fraîches nappées de sauce" loading="lazy">
+        <figcaption>Spaguetty boloneige bien chaud</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats">
+    <div class="stat">
+      <span class="stat__num" data-count="42">0</span>
+      <span class="stat__label">Restaurants partenaires</span>
+    </div>
+    <div class="stat">
+      <span class="stat__num" data-count="9600">0</span>
+      <span class="stat__label">Commandes livrées</span>
+    </div>
+    <div class="stat">
+      <span class="stat__num" data-count="2000" data-suffix=" Ar">0</span>
+      <span class="stat__label">Frais de livraison dès</span>
+    </div>
+    <div class="stat">
+      <span class="stat__num" data-count="25" data-suffix=" min">0</span>
+      <span class="stat__label">Temps de livraison moyen</span>
+    </div>
+  </section>
+
+  <section class="howitworks">
+    <h2>Comment ça marche</h2>
+    <div class="howitworks__grid">
+      <div class="step">
+        <span class="step__mark">Choisis</span>
+        <h3>Parcours les restaurants</h3>
+        <p>Sélectionne ton plat préféré, le prix en Ariary est affiché tout de suite.</p>
+      </div>
+      <div class="step">
+        <span class="step__mark">Commande</span>
+        <h3>Un livreur récupère ta commande</h3>
+        <p>Le livreur le plus proche va chercher ton repas dès qu'il est prêt.</p>
+      </div>
+      <div class="step">
+        <span class="step__mark">Savoure</span>
+        <h3>Tu paies en Ariary</h3>
+        <p>Espèces ou Mobile Money à la livraison, le montant affiché à la commande est celui que tu payes.</p>
+      </div>
+    </div>
+  </section>
+
+</section>
+
+<!-- ===== TEMPLATE DE SECTION GESTION ===== -->
+<section class="view" id="restaurants">
+  <div class="manage" data-section="restaurants"></div>
+</section>
+
+<section class="view" id="plats">
+  <div class="manage" data-section="plats"></div>
+</section>
+
+<section class="view" id="commandes">
+  <div class="manage" data-section="commandes"></div>
+</section>
+
+<section class="view" id="livreurs">
+  <div class="manage" data-section="livreurs"></div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="logo">
+      <span class="logo__mark">CH</span>
+      <span class="logo__text">CHRIS</span>
+    </div>
+    <p>POUR PLUS D'INFO CONCTACTER NOUS</p>
+  </div>
+    <div>
+      <p>E-mail : christellerakotoarivelo@gmail.com</p>
+      <p>Contact : 0387326797</p>
+       <P>Wachtsapp : 0339620430</P>
+    </div>
+</footer>
+
+<!-- ===== MODALE générique d'ajout ===== -->
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal" role="dialog" aria-modal="true">
+    <div class="modal__head">
+      <h3 id="modalTitle">Ajouter</h3>
+      <button class="modal__close" id="modalClose" aria-label="Fermer">✕</button>
+    </div>
+    <form id="modalForm" class="modal__form"></form>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
