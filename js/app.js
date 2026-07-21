@@ -166,7 +166,9 @@ const Huber = (() => {
         <div class="toolbar__search">
           <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
           <input type="search" placeholder="${cfg.searchPlaceholder}" value="${escapeHtml(state[sectionKey].query)}" data-action="search" />
+        </div>
       
+
       <div class="table-wrap">
         ${filtered.length ? renderTable(cfg, filtered, sectionKey) : renderEmpty(q)}
       </div>

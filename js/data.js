@@ -16,7 +16,6 @@ const HuberData = (() => {
       { id: "r3", nom: "Chez Fanja",         categorie: "Fast-food", adresse: "67 Ha, Antananarivo",     note: 4.2, statut: "Fermé" },
       { id: "r4", nom: "Sakafo Gasy",        categorie: "Malgache",  adresse: "Antsirabe centre",         note: 4.8, statut: "Ouvert" },
       { id: "r5", nom: "Ocean Fresh",        categorie: "Fruits de mer", adresse: "Toliara plage",        note: 4.6, statut: "Ouvert" },
-    
     ],
     plats: [
       { id: "p1", nom: "Romazava",         restaurant: "Koba Resto",  categorie: "Plat principal", prix: 8000,  statut: "Disponible" },
@@ -31,8 +30,6 @@ const HuberData = (() => {
       { id: "c3", client: "Nomena Rakoto",   restaurant: "Sakafo Gasy", livreur: "Rija Andrianasolo",  adresse: "Ambohipo",      montant: 7500,  statut: "En préparation" },
       { id: "c4", client: "Onja Randrianja", restaurant: "Ocean Fresh", livreur: "Fanja Rabemananjara",adresse: "Toliara centre",montant: 16000, statut: "Annulée" },
       { id: "c5", client: "Tiana Ramamonjy", restaurant: "Chez Fanja",  livreur: "Tojo Ravelojaona",   adresse: "Behoririka",    montant: 6000,  statut: "Livrée" },
-      { id: "c2", client: "Lova Rasoamanana",restaurant: "Zebu Grill",  livreur: "Hary Rakotomalala",  adresse: "Tanjombato",    montant: 18500, statut: "Livrée" },
-      { id: "c6", client: "Isaia Rakotomalala", restorant: "Anja resto", livreur: "Anissa Pazzy", Adresse: "Antanety", montant: 52000, statut: "En préparation" },
     ],
     livreurs: [
       { id: "l1", nom: "Rija Andrianasolo",   telephone: "034 12 345 67", vehicule: "Moto",  note: 4.8, statut: "Disponible" },
@@ -40,7 +37,6 @@ const HuberData = (() => {
       { id: "l3", nom: "Tojo Ravelojaona",    telephone: "032 44 567 89", vehicule: "Vélo",  note: 4.9, statut: "Disponible" },
       { id: "l4", nom: "Miora Rasoanaivo",    telephone: "034 55 678 90", vehicule: "Moto",  note: 4.5, statut: "Hors service" },
       { id: "l5", nom: "Fanja Rabemananjara", telephone: "033 66 789 01", vehicule: "Pied",  note: 4.7, statut: "Disponible" },
-      
     ],
   };
 
